@@ -1,0 +1,8 @@
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\bin\Debug\Hamilton.exe.config
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\bin\Debug\Hamilton.exe
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\bin\Debug\Hamilton.pdb
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\obj\Debug\Hamilton.csproj.AssemblyReference.cache
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\obj\Debug\Hamilton.csproj.CoreCompileInputs.cache
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\obj\Debug\Hamilton.exe
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\obj\Debug\Hamilton.pdb
+C:\Users\b3vetzol\source\repos\hamilton\Hamilton\Hamilton\obj\Debug\Hamilton.exe.config
